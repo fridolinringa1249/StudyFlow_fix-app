@@ -1,0 +1,129 @@
+/* ================= BACKGROUND & CONTENT ================= */
+ion-content {
+  --background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  font-family: 'Segoe UI', sans-serif;
+  
+  /* Memberi ruang scroll di paling bawah agar kartu terakhir tidak tertutup */
+  --padding-bottom: 180px !important; 
+}
+
+/* ================= WELCOME SECTION ================= */
+.welcome-section {
+  margin-bottom: 15px;
+  padding: 10px;
+
+  h1 {
+    font-weight: 800;
+    margin: 0;
+    font-size: 22px;
+  }
+
+  p {
+    color: #666;
+    margin-top: 4px;
+  }
+}
+
+/* ================= STAT CARD ================= */
+.stat-card {
+  border-radius: 20px;
+  --background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  margin-bottom: 15px;
+}
+
+.card-label {
+  font-weight: 700;
+  margin: 0;
+}
+
+/* ================= TIMER CARD ================= */
+.timer-card {
+  border-radius: 20px;
+  --background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.timer-display {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 15px 0;
+  letter-spacing: 2px;
+}
+
+/* ================= TASK CARD (LIST TUGAS) ================= */
+ion-card {
+  border-radius: 18px;
+  margin-bottom: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  transition: 0.25s ease;
+  --background: white;
+
+  h3 {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+    max-width: 80%;
+  }
+
+  p {
+    font-size: 14px;
+    color: #666;
+    margin: 4px 0;
+    display: block !important; /* Memastikan deskripsi & deadline muncul */
+    
+    ion-icon {
+      vertical-align: middle;
+      margin-right: 5px;
+    }
+  }
+}
+
+/* ================= TOMBOL AKSI DI DALAM CARD ================= */
+.task-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  padding-bottom: 5px;
+}
+
+ion-button[size="small"] {
+  --border-radius: 10px;
+  font-size: 12px;
+  height: 32px;
+}
+
+/* ================= FAB (TOMBOL TAMBAH UNGU) ================= */
+ion-fab {
+  /* POSISI BARU: Dinaikkan agar melayang di atas tugas */
+  margin-bottom: 90px; 
+  margin-right: 15px;
+  z-index: 999; 
+} /* <--- Tadi ini yang hilang, sudah saya tambahkan */
+
+ion-fab-button {
+  --background: linear-gradient(135deg, #7b61ff, #5a4bff);
+  box-shadow: 0 10px 20px rgba(123, 97, 255, 0.4);
+  width: 65px;
+  height: 65px;
+  transition: transform 0.3s ease;
+
+  &:active {
+    transform: scale(0.9);
+  }
+}
+
+/* ================= MODAL ================= */
+ion-modal {
+  --border-radius: 20px;
+}
+
+.btn-save {
+  --background: #4a89ff !important;
+  --color: white;
+  --border-radius: 12px;
+  height: 50px;
+  font-weight: 700;
+}
